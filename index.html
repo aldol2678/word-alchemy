@@ -1597,6 +1597,210 @@
     .bt-finish { text-align: center; color: #b3541e; font-weight: 700; }
     .bt-note { font-size: 12px; color: #8a7f6d; text-align: center; line-height: 1.5; }
     @media (prefers-color-scheme: dark) { .bt-note { color: #b3ad9c; } }
+      /* ================= ALDOL Platform Pilot UI ================= */
+      .aldol-card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 16px 18px;
+        margin-bottom: 14px;
+        box-shadow: var(--shadow);
+      }
+      .aldol-card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }
+      .aldol-card-title {
+        font-weight: 800;
+        font-size: 16px;
+        color: var(--ink);
+        margin: 0;
+      }
+      .aldol-badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        background: var(--chip);
+        color: var(--ink-soft);
+        border: 1px solid var(--line);
+      }
+      .aldol-badge.guest { color: var(--acc-daily); border-color: var(--gold-soft); }
+      .aldol-badge.linked { color: var(--teal); border-color: var(--teal); }
+      .aldol-badge.offline { color: var(--ink-soft); }
+      .aldol-account-name {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--ink);
+        margin: 2px 0 4px;
+      }
+      .aldol-account-sub {
+        font-size: 13px;
+        color: var(--ink-soft);
+        margin: 0 0 10px;
+        line-height: 1.5;
+      }
+      .aldol-sync-line {
+        font-size: 12px;
+        color: var(--ink-soft);
+        background: var(--panel-2);
+        border-radius: 10px;
+        padding: 8px 10px;
+        margin-bottom: 10px;
+      }
+      .aldol-sync-line[data-state="conflict"] { color: var(--danger); font-weight: 700; }
+      .aldol-sync-line[data-state="synced"] { color: var(--teal); }
+      .aldol-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }
+      .aldol-nick-row {
+        display: flex;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .aldol-nick-row input {
+        flex: 1;
+        min-width: 0;
+        padding: 8px 10px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--panel-2);
+        color: var(--ink);
+        font-size: 13px;
+      }
+      .aldol-auth-msg {
+        margin-top: 8px;
+        font-size: 12px;
+        color: var(--danger);
+        line-height: 1.45;
+      }
+      .aldol-lb-tabs {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 10px;
+      }
+      .aldol-lb-tab {
+        flex: 1;
+        padding: 7px 10px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: var(--panel-2);
+        color: var(--ink-soft);
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .aldol-lb-tab.on {
+        background: var(--acc-record);
+        color: #fff;
+        border-color: var(--acc-record);
+      }
+      .aldol-lb-pending {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--acc-daily);
+        background: var(--panel-2);
+        border: 1px solid var(--gold-soft);
+        border-radius: 10px;
+        padding: 8px 10px;
+        margin-bottom: 10px;
+      }
+      .aldol-lb-me {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: var(--panel-2);
+        border: 1px solid var(--line);
+        margin-bottom: 10px;
+        font-size: 13px;
+      }
+      .aldol-lb-me-tag {
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 7px;
+        border-radius: 999px;
+        background: var(--acc-record);
+        color: #fff;
+      }
+      .aldol-lb-list {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        max-height: 280px;
+        overflow-y: auto;
+      }
+      .aldol-lb-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 10px;
+        border-radius: 10px;
+        background: var(--panel-2);
+        font-size: 13px;
+      }
+      .aldol-lb-row.me {
+        border: 1px solid var(--acc-record);
+        background: var(--chip);
+      }
+      .aldol-lb-rank { min-width: 34px; font-weight: 800; color: var(--ink-soft); }
+      .aldol-lb-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
+      .aldol-lb-pts { color: var(--gold); font-weight: 800; }
+      .aldol-lb-empty { font-size: 13px; color: var(--ink-soft); padding: 14px 6px; text-align: center; }
+      .aldol-score-status {
+        margin: 8px 0 10px;
+        padding: 7px 10px;
+        border-radius: 10px;
+        font-size: 12px;
+        font-weight: 700;
+        background: var(--panel-2);
+        color: var(--ink-soft);
+      }
+      .aldol-score-status.ok { color: var(--teal); border: 1px solid var(--teal); }
+      .aldol-score-status.uncertain { color: var(--acc-daily); border: 1px solid var(--gold-soft); }
+      .aldol-cf-grid {
+        display: grid;
+        gap: 10px;
+        margin: 12px 0;
+        text-align: left;
+      }
+      .aldol-cf-box, .aldol-backup-item {
+        padding: 12px;
+        border-radius: 12px;
+        background: var(--panel-2);
+        border: 1px solid var(--line);
+        font-size: 13px;
+      }
+      .aldol-cf-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 4px;
+      }
+      .aldol-cf-latest {
+        font-size: 11px;
+        font-weight: 800;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--teal);
+        color: #fff;
+      }
+      .aldol-cf-meta { font-size: 12px; color: var(--ink-soft); margin-bottom: 2px; }
+      .aldol-cf-stats { font-size: 13px; color: var(--ink); margin-top: 6px; }
+      .aldol-backup-list { display: flex; flex-direction: column; gap: 10px; max-height: 300px; overflow-y: auto; margin: 10px 0; text-align: left; }
+      .aldol-backup-item button { margin-top: 8px; }
     </style>
     <noscript><style>#bootLoader { display: none !important; }</style></noscript>
   </head>
@@ -1860,7 +2064,10 @@
         <section class="home-section daily-section" id="dailySection">
           <div class="daily-head">
             <h2>오늘의 퍼즐</h2>
-            <span class="daily-date-badge" id="dailyDateBadge">----.--.--</span>
+            <div style="display:flex;align-items:center;gap:6px">
+              <button type="button" class="home-reset-btn" id="dailyOpenRankingBtn" style="margin:0;padding:4px 10px;font-size:12px">🏆 랭킹 보기</button>
+              <span class="daily-date-badge" id="dailyDateBadge">----.--.--</span>
+            </div>
           </div>
           <p class="sub">매일 정해지는 네 가지 퍼즐 — 모두에게 같은 문제예요. 모험 기록에는 남지 않고, 하루 첫 클리어에 XP를 받아요.</p>
           <div class="daily-meta">
@@ -1886,6 +2093,44 @@
         </section>
         </div>
         <div class="home-tab-panel" id="homeTabRecord" role="tabpanel" aria-label="내 기록" hidden>
+        <section class="aldol-card" id="aldolAccountCard" aria-label="알돌 계정 및 클라우드 동기화">
+          <div class="aldol-card-head">
+            <h3 class="aldol-card-title">알돌 계정 · 클라우드 저장</h3>
+            <span class="aldol-badge offline" id="aldolAccountBadge">연결 확인 중...</span>
+          </div>
+          <div class="aldol-account-name" id="aldolAccountName">연금술사</div>
+          <p class="aldol-account-sub" id="aldolAccountSub">계정 상태를 확인하고 있어요.</p>
+          <div class="aldol-sync-line" id="aldolSyncStatus" data-state="idle">동기화 대기 중</div>
+          <div class="aldol-actions">
+            <button type="button" class="big-btn teal" id="aldolGoogleLinkBtn" hidden style="padding:8px 14px;font-size:13px;min-height:36px">Google 계정 연결</button>
+            <button type="button" class="sub-btn" id="aldolGoogleSwitchBtn" hidden>기존 Google 계정으로 전환</button>
+            <button type="button" class="home-reset-btn" id="aldolManualSyncBtn" style="margin:0">지금 동기화</button>
+            <button type="button" class="home-reset-btn" id="aldolBackupListBtn" hidden style="margin:0">충돌 백업 사본 (0)</button>
+          </div>
+          <div class="aldol-nick-row" id="aldolNickRow" hidden>
+            <input type="text" id="aldolNickInput" maxlength="24" placeholder="랭킹에 표시할 닉네임 변경" aria-label="닉네임 변경" />
+            <button type="button" class="home-reset-btn" id="aldolNickSaveBtn" style="margin:0">저장</button>
+          </div>
+          <p class="aldol-auth-msg" id="aldolAuthMsg" hidden></p>
+        </section>
+
+        <section class="aldol-card" id="aldolLeaderboardCard" aria-label="단어 연금술 랭킹">
+          <div class="aldol-card-head">
+            <h3 class="aldol-card-title">🏆 단어 연금술 랭킹</h3>
+            <button type="button" class="home-reset-btn" id="aldolLbRefreshBtn" style="margin:0">새로고침</button>
+          </div>
+          <div class="aldol-lb-tabs" role="tablist" aria-label="랭킹 기간">
+            <button type="button" class="aldol-lb-tab on" data-lb-period="daily" role="tab" aria-selected="true">오늘</button>
+            <button type="button" class="aldol-lb-tab" data-lb-period="weekly" role="tab" aria-selected="false">이번 주</button>
+            <button type="button" class="aldol-lb-tab" data-lb-period="all" role="tab" aria-selected="false">전체</button>
+          </div>
+          <div class="aldol-lb-pending" id="aldolLbPendingNotice" hidden></div>
+          <div class="aldol-lb-me" id="aldolLeaderboardMe" hidden></div>
+          <div class="aldol-lb-list" id="aldolLeaderboardList">
+            <div class="aldol-lb-empty">랭킹을 불러오는 중...</div>
+          </div>
+        </section>
+
         <div class="home-progress" id="homeProgressPanel">
           <div class="home-progress-head">
             <span class="hp-title"><span class="ui-ic" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><use href="#ic-save"></use></svg></span> 저장된 진행 현황</span>
@@ -2046,6 +2291,7 @@
             <div class="stars" id="clearStars"><span class="ui-ic" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><use href="#ic-star"></use></svg></span><span class="ui-ic" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><use href="#ic-star"></use></svg></span><span class="ui-ic" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><use href="#ic-star"></use></svg></span></div>
             <p id="clearText"></p>
             <div class="xp-gain-box" id="clearXpBox" hidden></div>
+            <div class="aldol-score-status" id="clearScoreStatus" hidden></div>
             <div class="card-actions">
               <button type="button" class="sub-btn" id="clearShareBtn">공유하기</button>
               <button type="button" class="sub-btn" id="clearCopyLinkBtn">링크 복사</button>
@@ -2063,20 +2309,6 @@
             <p>이제 <b>연쇄 합성 연구소</b>에서 마음껏 연쇄를 실험해 보세요.<br />물+불로 증기를, 증기+바람으로 구름까지 이어가 보세요.</p>
             <button type="button" class="big-btn" id="endLabBtn">연구소 가기</button>
             <button type="button" class="big-btn ghost" id="endReplayBtn">처음부터 다시</button>
-          </div>
-        </div>
-
-        <!-- Challenge success overlay (도전 링크로 온 플레이 전용) -->
-        <div class="overlay" id="chOverlay" hidden>
-          <div class="card">
-            <h2 id="chTitle">도전 성공!</h2>
-            <div class="stars" id="chStars" hidden></div>
-            <p id="chText"></p>
-            <div class="card-actions">
-              <button type="button" class="sub-btn" id="chShareBtn">결과 공유하기</button>
-              <button type="button" class="sub-btn" id="chCopyLinkBtn">링크 복사</button>
-            </div>
-            <button type="button" class="big-btn teal" id="chCloseBtn">메인으로</button>
           </div>
         </div>
 
@@ -2260,6 +2492,21 @@
         </div>
       </section>
     </main>
+
+    <!-- Challenge / Daily success overlay (게임·데일리 화면 양쪽에서 보이도록 body 직속) -->
+    <div class="overlay" id="chOverlay" hidden>
+      <div class="card">
+        <h2 id="chTitle">도전 성공!</h2>
+        <div class="stars" id="chStars" hidden></div>
+        <p id="chText"></p>
+        <div class="aldol-score-status" id="chScoreStatus" hidden></div>
+        <div class="card-actions">
+          <button type="button" class="sub-btn" id="chShareBtn">결과 공유하기</button>
+          <button type="button" class="sub-btn" id="chCopyLinkBtn">링크 복사</button>
+        </div>
+        <button type="button" class="big-btn teal" id="chCloseBtn">메인으로</button>
+      </div>
+    </div>
 
     <!-- 잠긴 스테이지 안내 토스트 (메인·게임 양쪽 화면에서 보이도록 body 직속) -->
     <div class="lock-toast" id="lockToast" hidden role="status" aria-live="polite"></div>
@@ -3150,6 +3397,7 @@ function saveGameNow() {
     if (ind) ind.innerHTML = UI_ICON("save") + " 저장됨";
     const hs = document.getElementById("homeSaveState");
     if (hs) hs.textContent = hasAnyProgress() ? "저장된 기록이 있어요 · 이어하기 가능" : "자동 저장 켜짐 · 아직 진행 기록은 없어요";
+    if (window.WordAlchemyPlatform) window.WordAlchemyPlatform.onLocalSave();
     return true;
   } catch (e) { return false; }
 }
@@ -5645,6 +5893,15 @@ function stageCleared() {
   setBusy(false); state.busy = false;
   updateHUD();
   saveGameNow();
+  if (window.WordAlchemyPlatform) {
+    window.WordAlchemyPlatform.onStageCleared({
+      stageIdx: state.stageIdx,
+      title: st.title,
+      stars: stars,
+      score: state.score,
+      clearedCount: clearedMainCount()
+    });
+  }
 }
 function showEnd() {
   state.finished = true;
@@ -8250,6 +8507,7 @@ function saveDailyData() {
       clears: dailyData.clears, modes: dailyData.modes,
       xpDates: dailyData.xpDates, bonusDates: dailyData.bonusDates
     }));
+    if (window.WordAlchemyPlatform) window.WordAlchemyPlatform.onLocalSave();
     return true;
   } catch (e) { return false; }
 }
@@ -8725,6 +8983,12 @@ function dailyComboCleared() {
   $("chOverlay").hidden = false;
   setBusy(false); state.busy = false;
   renderDailyCard();
+  if (window.WordAlchemyPlatform && !DC.challenge) {
+    window.WordAlchemyPlatform.onDailyCleared({
+      mode: DC.mode, dateStr: dateStr, attempts: attempts, par: DC.par,
+      perfect: perfect, count: DC.count, hintStep: DC.hintStep, streak: res
+    });
+  }
   try { sfx.success(); } catch (e) { /* 무시 */ }
 }
 function dailyTimePersonalBest() {
@@ -8965,6 +9229,12 @@ function dailyRiddleCleared() {
   $("chOverlay").hidden = false;
   setBusy(false); state.busy = false;
   renderDailyCard();
+  if (window.WordAlchemyPlatform && !DR.challenge) {
+    window.WordAlchemyPlatform.onDailyCleared({
+      mode: "riddle", dateStr: dateStr, attempts: DR.attempts,
+      firstTry: firstTry, hintStep: DR.hintStep, streak: res
+    });
+  }
   try { sfx.success(); } catch (e) { /* 무시 */ }
 }
 
@@ -9076,6 +9346,12 @@ function dailyStageCleared(word) {
   $("chOverlay").hidden = false;
   setBusy(false); state.busy = false;
   renderDailyCard();
+  if (window.WordAlchemyPlatform && !DS.challenge) {
+    window.WordAlchemyPlatform.onDailyCleared({
+      mode: "stage", dateStr: dateStr, attempts: DS.attempts,
+      hintStep: DS.hintStep, streak: res
+    });
+  }
   try { sfx.success(); } catch (e) { /* 무시 */ }
 }
 
@@ -9102,6 +9378,46 @@ document.querySelectorAll(".combo-total").forEach(e => { e.textContent = String(
 if (loadedSaveData && hasAnyProgress()) saveGameNow();
 /* 도전 링크(?ch=...)로 들어온 경우, 저장 복원이 끝난 뒤 도전장을 띄운다 */
 initChallengeFromURL();
+
+/* ALDOL 플랫폼 어댑터용 세이브 브리지 */
+window.__WA_BRIDGE__ = {
+  collectSaveData: () => collectSaveData(),
+  getDailyData: () => ({
+    clears: Object.assign({}, dailyData.clears),
+    modes: JSON.parse(JSON.stringify(dailyData.modes || { combo: {}, stage: {}, riddle: {}, time: {} })),
+    xpDates: Object.assign({}, dailyData.xpDates),
+    bonusDates: Object.assign({}, dailyData.bonusDates)
+  }),
+  applyCloudData: (saveRaw, dailyRaw) => {
+    const st = saveStorage();
+    if (saveRaw) {
+      const norm = normalizeSave(saveRaw);
+      if (norm) {
+        applySave(norm);
+        if (st) {
+          try { st.setItem(SAVE_KEY, JSON.stringify(collectSaveData())); } catch (e) { /* ignore */ }
+        }
+      }
+    }
+    if (dailyRaw && typeof dailyRaw === "object") {
+      if (st) {
+        try {
+          st.setItem(DAILY_KEY, JSON.stringify({
+            v: SAVE_VERSION, version: SAVE_VERSION,
+            savedAt: new Date().toISOString(),
+            clears: dailyRaw.clears || {},
+            modes: dailyRaw.modes || { combo: {}, stage: {}, riddle: {}, time: {} },
+            xpDates: dailyRaw.xpDates || {},
+            bonusDates: dailyRaw.bonusDates || {}
+          }));
+        } catch (e) { /* ignore */ }
+      }
+      dailyData = loadDailyData();
+    }
+    loadStage(state.stageIdx || 0);
+    updateHUD(); renderPouch(); renderDict(); renderComboPanel(); renderHomeProgress();
+  }
+};
 </script>
 <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('/sw.js').catch(() => {}); }); }
@@ -10236,5 +10552,32 @@ document.addEventListener("visibilitychange", () => {
   }, 300);
 })();
 </script>
+<!-- ALDOL 클라우드 세이브 충돌 해결 모달 -->
+<div class="overlay" id="aldolConflictOverlay" hidden role="dialog" aria-modal="true" aria-label="클라우드 저장 충돌 해결">
+  <div class="card" style="max-width:460px;width:92vw">
+    <h2>저장 기록이 서로 달라요</h2>
+    <p style="font-size:13px;color:var(--ink-soft);margin:4px 0 8px">이 기기와 클라우드에 서로 다른 진행 기록이 있어요. 이어서 사용할 기록을 선택해 주세요. 선택하지 않은 쪽도 백업 사본으로 안전하게 남아요.</p>
+    <div class="aldol-cf-grid">
+      <div class="aldol-cf-box" id="aldolConflictLocal"></div>
+      <div class="aldol-cf-box" id="aldolConflictCloud"></div>
+    </div>
+    <div class="card-actions" style="flex-direction:column;gap:8px">
+      <button type="button" class="big-btn teal" id="aldolConflictUseCloud" style="width:100%">클라우드 기록 사용</button>
+      <button type="button" class="big-btn ghost" id="aldolConflictUseLocal" style="width:100%">이 기기 기록 사용</button>
+    </div>
+  </div>
+</div>
+
+<!-- ALDOL 충돌 백업 사본 보기 모달 -->
+<div class="overlay" id="aldolBackupOverlay" hidden role="dialog" aria-modal="true" aria-label="충돌 백업 사본 목록">
+  <div class="card" style="max-width:460px;width:92vw">
+    <h2>충돌 백업 사본</h2>
+    <p style="font-size:13px;color:var(--ink-soft);margin:4px 0 8px">충돌 해결 시 선택하지 않은 기록이 사본으로 보관돼요. 원하면 언제든 복원할 수 있어요.</p>
+    <div class="aldol-backup-list" id="aldolBackupList"></div>
+    <button type="button" class="big-btn ghost" id="aldolBackupCloseBtn" style="width:100%">닫기</button>
+  </div>
+</div>
+
+<script src="/platform-adapter.js" defer></script>
 </body>
 </html>
